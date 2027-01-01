@@ -1,434 +1,451 @@
 {
- "scannedAt": "2026-12-02T03:03:22.531Z",
+ "scannedAt": "2027-01-01T15:09:37.732Z",
  "groups": {
   "BOW": {
-   "count": 208,
+   "count": 224,
    "reforges": {
     "deadly": 4,
-    "hasty": 25,
-    "headstrong": 1,
-    "precise": 41,
+    "fine": 1,
+    "grand": 1,
+    "hasty": 27,
+    "neat": 1,
+    "precise": 45,
     "rapid": 15,
-    "spiritual": 114,
-    "unreal": 8
+    "spiritual": 123,
+    "unreal": 7
    }
   },
   "GAUNTLET": {
-   "count": 46,
+   "count": 29,
    "reforges": {
-    "auspicious": 18,
-    "dirty": 5,
-    "fabled": 3,
-    "fleet": 4,
-    "refined": 1,
-    "scraped": 2,
-    "withered": 13
+    "ambered": 1,
+    "auspicious": 4,
+    "dirty": 4,
+    "fabled": 7,
+    "fleet": 1,
+    "heated": 1,
+    "scraped": 1,
+    "withered": 10
    }
   },
   "LONGSWORD": {
-   "count": 88,
+   "count": 156,
    "reforges": {
-    "dirty": 1,
-    "fabled": 19,
+    "dirty": 2,
+    "fabled": 40,
     "legendary": 1,
-    "withered": 67
+    "sharp": 1,
+    "spicy": 1,
+    "withered": 111
    }
   },
   "MAGE_SWORD": {
-   "count": 91,
+   "count": 95,
    "reforges": {
-    "epic": 1,
-    "fabled": 1,
-    "gilded": 12,
-    "heroic": 71,
-    "legendary": 1,
-    "suspicious": 4,
-    "withered": 1
+    "epic": 3,
+    "fair": 1,
+    "gentle": 1,
+    "gilded": 26,
+    "heroic": 59,
+    "sharp": 1,
+    "spicy": 2,
+    "withered": 2
    }
   },
   "SWORD": {
-   "count": 962,
+   "count": 934,
    "reforges": {
-    "aote_stone": 16,
+    "aote_stone": 12,
     "coldfusion": 6,
-    "dirty": 7,
-    "epic": 11,
-    "fabled": 430,
-    "fair": 4,
-    "fanged": 4,
-    "fast": 8,
-    "gentle": 2,
-    "gilded": 21,
-    "heroic": 84,
-    "legendary": 12,
-    "odd_sword": 4,
-    "sharp": 21,
-    "spicy": 41,
-    "suspicious": 37,
-    "withered": 254
+    "dirty": 5,
+    "epic": 5,
+    "fabled": 404,
+    "fanged": 2,
+    "fast": 4,
+    "gentle": 7,
+    "gilded": 25,
+    "heroic": 94,
+    "legendary": 8,
+    "odd_sword": 1,
+    "polished": 2,
+    "sharp": 16,
+    "spicy": 40,
+    "suspicious": 48,
+    "withered": 255
    }
   }
  },
  "weapons": {
   "ASPECT_OF_THE_DRAGON": {
-   "count": 39,
+   "count": 32,
    "reforges": {
-    "epic": 2,
-    "fabled": 10,
-    "heroic": 3,
-    "legendary": 3,
-    "sharp": 6,
-    "spicy": 9,
+    "dirty": 1,
+    "epic": 1,
+    "fabled": 12,
+    "heroic": 1,
+    "legendary": 2,
+    "sharp": 1,
+    "spicy": 8,
     "withered": 6
    }
   },
   "ASPECT_OF_THE_END": {
-   "count": 6,
+   "count": 11,
    "reforges": {
-    "aote_stone": 5,
-    "sharp": 1
+    "aote_stone": 6,
+    "fast": 1,
+    "heroic": 3,
+    "spicy": 1
+   }
+  },
+  "ASPECT_OF_THE_JERRY_SIGNATURE": {
+   "count": 1,
+   "reforges": {
+    "withered": 1
    }
   },
   "ASPECT_OF_THE_VOID": {
-   "count": 19,
+   "count": 12,
    "reforges": {
-    "aote_stone": 11,
-    "heroic": 8
+    "aote_stone": 6,
+    "heroic": 6
    }
   },
   "ASTRAEA": {
-   "count": 1,
+   "count": 5,
    "reforges": {
-    "suspicious": 1
+    "heroic": 1,
+    "polished": 2,
+    "withered": 2
    }
   },
   "ATOMSPLIT_KATANA": {
-   "count": 127,
+   "count": 102,
    "reforges": {
-    "fabled": 96,
-    "fanged": 1,
+    "fabled": 83,
+    "sharp": 1,
     "spicy": 1,
-    "suspicious": 1,
-    "withered": 28
+    "withered": 17
    }
   },
   "AXE_OF_THE_SHREDDED": {
-   "count": 64,
+   "count": 28,
    "reforges": {
-    "dirty": 1,
-    "fabled": 38,
-    "suspicious": 5,
-    "withered": 20
+    "fabled": 16,
+    "suspicious": 2,
+    "withered": 10
    }
   },
   "BAT_WAND": {
-   "count": 30,
+   "count": 12,
    "reforges": {
-    "fabled": 1,
-    "heroic": 28,
-    "suspicious": 1
+    "heroic": 12
+   }
+  },
+  "BLADE_OF_THE_VOLCANO": {
+   "count": 2,
+   "reforges": {
+    "fabled": 2
    }
   },
   "BONE_BOOMERANG": {
-   "count": 17,
+   "count": 21,
    "reforges": {
     "precise": 1,
-    "spiritual": 16
+    "rapid": 2,
+    "spiritual": 18
    }
   },
   "BONZO_STAFF": {
-   "count": 5,
+   "count": 6,
    "reforges": {
+    "epic": 1,
     "heroic": 5
    }
   },
   "BOUQUET_OF_LIES": {
-   "count": 21,
+   "count": 14,
    "reforges": {
     "fabled": 6,
-    "heroic": 1,
-    "legendary": 1,
-    "spicy": 4,
-    "withered": 9
-   }
-  },
-  "BURSTFIRE_DAGGER": {
-   "count": 13,
-   "reforges": {
-    "coldfusion": 1,
-    "fabled": 5,
+    "spicy": 1,
     "suspicious": 1,
     "withered": 6
    }
   },
-  "BURSTMAW_DAGGER": {
-   "count": 13,
+  "BURSTFIRE_DAGGER": {
+   "count": 10,
    "reforges": {
-    "fabled": 5,
-    "suspicious": 4,
-    "withered": 4
+    "fabled": 6,
+    "sharp": 1,
+    "suspicious": 1,
+    "withered": 2
    }
   },
-  "CONJURING_SWORD": {
-   "count": 4,
+  "BURSTMAW_DAGGER": {
+   "count": 18,
    "reforges": {
-    "fair": 1,
-    "fast": 2,
-    "spicy": 1
+    "fabled": 10,
+    "spicy": 1,
+    "suspicious": 5,
+    "withered": 2
    }
   },
   "CRYPT_BOW": {
-   "count": 1,
+   "count": 3,
    "reforges": {
-    "deadly": 1
+    "fine": 1,
+    "neat": 1,
+    "unreal": 1
    }
   },
   "CRYPT_DREADLORD_SWORD": {
    "count": 2,
    "reforges": {
     "epic": 1,
-    "suspicious": 1
+    "fair": 1
    }
   },
   "DAEDALUS_AXE": {
-   "count": 64,
+   "count": 107,
    "reforges": {
-    "dirty": 2,
-    "epic": 2,
-    "fabled": 23,
-    "spicy": 4,
-    "suspicious": 5,
-    "withered": 28
+    "dirty": 1,
+    "fabled": 44,
+    "sharp": 1,
+    "spicy": 2,
+    "suspicious": 1,
+    "withered": 58
    }
   },
   "DARK_CLAYMORE": {
-   "count": 29,
+   "count": 25,
    "reforges": {
-    "fabled": 2,
-    "withered": 27
+    "fabled": 6,
+    "withered": 19
    }
   },
   "DEATH_BOW": {
    "count": 2,
    "reforges": {
-    "rapid": 1,
-    "spiritual": 1
-   }
-  },
-  "EARTH_SHARD": {
-   "count": 1,
-   "reforges": {
-    "fast": 1
+    "rapid": 2
    }
   },
   "EMERALD_BLADE": {
-   "count": 3,
+   "count": 7,
    "reforges": {
-    "fabled": 1,
-    "withered": 2
-   }
-  },
-  "END_STONE_BOW": {
-   "count": 1,
-   "reforges": {
-    "unreal": 1
+    "fabled": 2,
+    "withered": 5
    }
   },
   "FELTHORN_REAPER": {
-   "count": 12,
+   "count": 30,
    "reforges": {
-    "fabled": 6,
-    "withered": 6
+    "dirty": 1,
+    "fabled": 7,
+    "legendary": 1,
+    "sharp": 1,
+    "spicy": 1,
+    "withered": 19
    }
   },
   "FIREDUST_DAGGER": {
-   "count": 2,
+   "count": 1,
    "reforges": {
-    "fabled": 1,
-    "withered": 1
+    "suspicious": 1
    }
   },
   "FLAMING_FLAY": {
-   "count": 15,
+   "count": 5,
    "reforges": {
-    "dirty": 2,
-    "fabled": 7,
-    "withered": 6
+    "fabled": 2,
+    "suspicious": 1,
+    "withered": 2
    }
   },
   "FLOWER_OF_TRUTH": {
-   "count": 13,
-   "reforges": {
-    "fabled": 2,
-    "sharp": 1,
-    "spicy": 1,
-    "withered": 9
-   }
-  },
-  "FROZEN_SCYTHE": {
-   "count": 11,
-   "reforges": {
-    "heroic": 10,
-    "legendary": 1
-   }
-  },
-  "GEMSTONE_GAUNTLET": {
-   "count": 46,
-   "reforges": {
-    "auspicious": 18,
-    "dirty": 5,
-    "fabled": 3,
-    "fleet": 4,
-    "refined": 1,
-    "scraped": 2,
-    "withered": 13
-   }
-  },
-  "GIANTS_SWORD": {
-   "count": 47,
-   "reforges": {
-    "dirty": 1,
-    "fabled": 11,
-    "legendary": 1,
-    "withered": 34
-   }
-  },
-  "GIANT_CLEAVER": {
    "count": 7,
    "reforges": {
     "fabled": 1,
-    "legendary": 1,
     "sharp": 1,
     "spicy": 1,
+    "withered": 4
+   }
+  },
+  "FROZEN_SCYTHE": {
+   "count": 13,
+   "reforges": {
+    "gentle": 1,
+    "heroic": 12
+   }
+  },
+  "GEMSTONE_GAUNTLET": {
+   "count": 29,
+   "reforges": {
+    "ambered": 1,
+    "auspicious": 4,
+    "dirty": 4,
+    "fabled": 7,
+    "fleet": 1,
+    "heated": 1,
+    "scraped": 1,
+    "withered": 10
+   }
+  },
+  "GIANTS_SWORD": {
+   "count": 101,
+   "reforges": {
+    "dirty": 1,
+    "fabled": 27,
+    "withered": 73
+   }
+  },
+  "GIANT_CLEAVER": {
+   "count": 10,
+   "reforges": {
+    "fabled": 3,
+    "spicy": 4,
     "withered": 3
    }
   },
   "GLACIAL_SCYTHE": {
-   "count": 14,
+   "count": 17,
    "reforges": {
-    "heroic": 12,
-    "suspicious": 1,
+    "heroic": 14,
+    "sharp": 1,
+    "spicy": 1,
     "withered": 1
    }
   },
   "HEARTFIRE_DAGGER": {
-   "count": 43,
+   "count": 32,
    "reforges": {
-    "coldfusion": 2,
-    "fabled": 32,
-    "suspicious": 2,
-    "withered": 7
-   }
-  },
-  "HEARTMAW_DAGGER": {
-   "count": 43,
-   "reforges": {
-    "coldfusion": 2,
-    "fabled": 34,
-    "suspicious": 2,
+    "coldfusion": 4,
+    "fabled": 23,
     "withered": 5
    }
   },
-  "HYPERION": {
-   "count": 98,
+  "HEARTMAW_DAGGER": {
+   "count": 34,
    "reforges": {
-    "fabled": 5,
-    "fanged": 1,
-    "heroic": 68,
-    "withered": 24
+    "coldfusion": 2,
+    "fabled": 19,
+    "suspicious": 5,
+    "withered": 8
+   }
+  },
+  "HYPERION": {
+   "count": 112,
+   "reforges": {
+    "fabled": 16,
+    "heroic": 71,
+    "suspicious": 3,
+    "withered": 22
    }
   },
   "HYPER_CLEAVER": {
-   "count": 1,
+   "count": 7,
    "reforges": {
-    "fabled": 1
+    "fabled": 4,
+    "sharp": 1,
+    "spicy": 2
    }
   },
   "ICE_SPRAY_WAND": {
-   "count": 4,
+   "count": 2,
    "reforges": {
-    "epic": 1,
-    "fast": 1,
     "heroic": 2
    }
   },
-  "INK_WAND": {
-   "count": 1,
-   "reforges": {
-    "heroic": 1
-   }
-  },
   "ITEM_SPIRIT_BOW": {
-   "count": 17,
+   "count": 14,
    "reforges": {
     "hasty": 1,
     "precise": 3,
-    "rapid": 4,
-    "spiritual": 6,
-    "unreal": 3
+    "rapid": 2,
+    "spiritual": 7,
+    "unreal": 1
    }
   },
   "JUJU_SHORTBOW": {
-   "count": 98,
+   "count": 89,
    "reforges": {
-    "hasty": 2,
-    "headstrong": 1,
-    "precise": 20,
-    "rapid": 7,
-    "spiritual": 68
+    "deadly": 1,
+    "hasty": 1,
+    "precise": 21,
+    "rapid": 4,
+    "spiritual": 62
    }
   },
   "LAST_BREATH": {
    "count": 4,
    "reforges": {
-    "precise": 1,
+    "rapid": 1,
     "spiritual": 3
    }
   },
   "LIVID_DAGGER": {
-   "count": 59,
+   "count": 56,
    "reforges": {
-    "dirty": 1,
-    "fabled": 33,
-    "sharp": 3,
-    "spicy": 8,
-    "suspicious": 1,
-    "withered": 13
+    "fabled": 26,
+    "fast": 1,
+    "heroic": 2,
+    "legendary": 1,
+    "sharp": 1,
+    "spicy": 5,
+    "withered": 20
+   }
+  },
+  "MACHINE_GUN_BOW": {
+   "count": 2,
+   "reforges": {
+    "deadly": 1,
+    "unreal": 1
+   }
+  },
+  "MAGMA_BOW": {
+   "count": 1,
+   "reforges": {
+    "rapid": 1
    }
   },
   "MAWDUST_DAGGER": {
-   "count": 4,
+   "count": 3,
    "reforges": {
-    "coldfusion": 1,
-    "fabled": 2,
-    "spicy": 1
+    "spicy": 1,
+    "suspicious": 1,
+    "withered": 1
    }
   },
   "MIDAS_STAFF": {
-   "count": 16,
+   "count": 36,
    "reforges": {
-    "gilded": 12,
-    "heroic": 4
+    "gilded": 26,
+    "heroic": 9,
+    "withered": 1
    }
   },
   "MIDAS_SWORD": {
-   "count": 21,
+   "count": 28,
    "reforges": {
-    "gilded": 21
+    "fabled": 1,
+    "gilded": 25,
+    "sharp": 1,
+    "withered": 1
    }
   },
   "MOSQUITO_BOW": {
-   "count": 12,
+   "count": 13,
    "reforges": {
-    "precise": 3,
+    "precise": 1,
     "rapid": 2,
-    "spiritual": 7
+    "spiritual": 10
    }
   },
   "PIGMAN_SWORD": {
-   "count": 1,
+   "count": 4,
    "reforges": {
-    "suspicious": 1
+    "epic": 1,
+    "legendary": 1,
+    "suspicious": 2
    }
   },
   "POLTERGEIST_PITCHFORK": {
@@ -439,202 +456,235 @@
    }
   },
   "POOCH_SWORD": {
-   "count": 13,
+   "count": 43,
    "reforges": {
-    "fabled": 6,
-    "sharp": 1,
-    "suspicious": 3,
-    "withered": 3
+    "dirty": 1,
+    "fabled": 16,
+    "spicy": 1,
+    "suspicious": 9,
+    "withered": 16
    }
   },
   "RAGNAROCK_AXE": {
-   "count": 3,
+   "count": 11,
    "reforges": {
-    "withered": 3
+    "withered": 11
    }
   },
   "RAIDER_AXE": {
-   "count": 2,
+   "count": 1,
    "reforges": {
-    "legendary": 1,
-    "withered": 1
+    "sharp": 1
    }
   },
   "REAPER_SCYTHE": {
-   "count": 6,
+   "count": 4,
    "reforges": {
-    "fabled": 1,
+    "fabled": 2,
     "heroic": 1,
-    "spicy": 1,
-    "suspicious": 2,
     "withered": 1
    }
   },
   "REAPER_SWORD": {
-   "count": 13,
+   "count": 18,
    "reforges": {
-    "epic": 1,
-    "fabled": 5,
-    "fast": 1,
-    "odd_sword": 1,
-    "sharp": 1,
-    "withered": 4
+    "fabled": 11,
+    "spicy": 2,
+    "suspicious": 2,
+    "withered": 3
+   }
+  },
+  "REVENANT_SWORD": {
+   "count": 2,
+   "reforges": {
+    "fabled": 1,
+    "spicy": 1
    }
   },
   "RUNAANS_BOW": {
-   "count": 7,
+   "count": 13,
    "reforges": {
-    "spiritual": 3,
-    "unreal": 4
+    "precise": 2,
+    "spiritual": 8,
+    "unreal": 3
+   }
+  },
+  "RUNIC_STAFF": {
+   "count": 1,
+   "reforges": {
+    "spicy": 1
    }
   },
   "SCORPION_BOW": {
+   "count": 4,
+   "reforges": {
+    "precise": 2,
+    "rapid": 1,
+    "unreal": 1
+   }
+  },
+  "SCORPION_FOIL": {
+   "count": 10,
+   "reforges": {
+    "fabled": 4,
+    "sharp": 1,
+    "suspicious": 1,
+    "withered": 4
+   }
+  },
+  "SCYLLA": {
+   "count": 1,
+   "reforges": {
+    "suspicious": 1
+   }
+  },
+  "SHADOW_FURY": {
+   "count": 77,
+   "reforges": {
+    "epic": 1,
+    "fabled": 37,
+    "heroic": 1,
+    "sharp": 3,
+    "spicy": 5,
+    "suspicious": 4,
+    "withered": 26
+   }
+  },
+  "SHAMAN_SWORD": {
+   "count": 3,
+   "reforges": {
+    "suspicious": 3
+   }
+  },
+  "SILENT_DEATH": {
+   "count": 4,
+   "reforges": {
+    "fast": 1,
+    "gentle": 2,
+    "spicy": 1
+   }
+  },
+  "SNIPER_BOW": {
    "count": 1,
    "reforges": {
     "hasty": 1
    }
   },
-  "SCORPION_FOIL": {
-   "count": 23,
-   "reforges": {
-    "fabled": 9,
-    "fanged": 1,
-    "suspicious": 2,
-    "withered": 11
-   }
-  },
-  "SHADOW_FURY": {
-   "count": 85,
-   "reforges": {
-    "dirty": 1,
-    "fabled": 41,
-    "fanged": 1,
-    "fast": 1,
-    "legendary": 1,
-    "sharp": 1,
-    "spicy": 4,
-    "suspicious": 4,
-    "withered": 31
-   }
-  },
-  "SILENT_DEATH": {
-   "count": 1,
-   "reforges": {
-    "legendary": 1
-   }
-  },
   "SOUL_WHIP": {
-   "count": 5,
+   "count": 3,
    "reforges": {
     "fabled": 2,
-    "withered": 3
-   }
-  },
-  "SPIDER_QUEENS_STINGER": {
-   "count": 1,
-   "reforges": {
-    "rapid": 1
+    "fanged": 1
    }
   },
   "STING": {
-   "count": 56,
+   "count": 42,
    "reforges": {
-    "fabled": 41,
+    "fabled": 31,
+    "fanged": 1,
     "suspicious": 1,
-    "withered": 14
+    "withered": 9
    }
   },
   "STONE_BLADE": {
-   "count": 5,
+   "count": 3,
    "reforges": {
-    "epic": 1,
-    "fabled": 2,
-    "legendary": 1,
-    "sharp": 1
+    "fabled": 1,
+    "sharp": 1,
+    "withered": 1
    }
   },
-  "SWORD_OF_REVELATIONS": {
+  "TARANTULA_FANG": {
    "count": 2,
    "reforges": {
-    "legendary": 1,
-    "withered": 1
-   }
-  },
-  "TERMINATOR": {
-   "count": 47,
-   "reforges": {
-    "deadly": 3,
-    "hasty": 21,
-    "precise": 13,
-    "spiritual": 10
-   }
-  },
-  "TORMENTOR": {
-   "count": 1,
-   "reforges": {
-    "withered": 1
-   }
-  },
-  "TRIBAL_SPEAR": {
-   "count": 1,
-   "reforges": {
-    "withered": 1
-   }
-  },
-  "VALKYRIE": {
-   "count": 1,
-   "reforges": {
-    "withered": 1
-   }
-  },
-  "VOIDEDGE_KATANA": {
-   "count": 10,
-   "reforges": {
-    "fabled": 6,
-    "withered": 4
-   }
-  },
-  "VORPAL_KATANA": {
-   "count": 20,
-   "reforges": {
-    "fabled": 14,
-    "sharp": 1,
-    "suspicious": 2,
-    "withered": 3
-   }
-  },
-  "YETI_SWORD": {
-   "count": 13,
-   "reforges": {
-    "heroic": 12,
+    "fabled": 1,
     "suspicious": 1
    }
   },
-  "ZOMBIE_COMMANDER_WHIP": {
-   "count": 21,
+  "TERMINATOR": {
+   "count": 56,
    "reforges": {
-    "epic": 3,
-    "fair": 2,
-    "fast": 2,
+    "deadly": 2,
+    "hasty": 24,
+    "precise": 15,
+    "spiritual": 15
+   }
+  },
+  "TORMENTOR": {
+   "count": 4,
+   "reforges": {
+    "fabled": 1,
+    "suspicious": 1,
+    "withered": 2
+   }
+  },
+  "VALKYRIE": {
+   "count": 4,
+   "reforges": {
+    "dirty": 2,
+    "fabled": 1,
+    "withered": 1
+   }
+  },
+  "VENOMS_TOUCH": {
+   "count": 1,
+   "reforges": {
+    "grand": 1
+   }
+  },
+  "VOIDEDGE_KATANA": {
+   "count": 12,
+   "reforges": {
+    "fabled": 6,
+    "spicy": 2,
+    "suspicious": 1,
+    "withered": 3
+   }
+  },
+  "VORPAL_KATANA": {
+   "count": 13,
+   "reforges": {
+    "fabled": 11,
+    "withered": 2
+   }
+  },
+  "YETI_SWORD": {
+   "count": 8,
+   "reforges": {
+    "epic": 1,
+    "heroic": 7
+   }
+  },
+  "ZOMBIE_COMMANDER_WHIP": {
+   "count": 10,
+   "reforges": {
+    "epic": 1,
+    "fabled": 2,
+    "fast": 1,
     "gentle": 2,
-    "legendary": 1,
-    "odd_sword": 3,
-    "sharp": 4,
-    "spicy": 4
+    "heroic": 1,
+    "legendary": 2,
+    "suspicious": 1
    }
   },
   "ZOMBIE_KNIGHT_SWORD": {
-   "count": 2,
+   "count": 4,
    "reforges": {
-    "fair": 1,
-    "legendary": 1
+    "gentle": 1,
+    "heroic": 1,
+    "odd_sword": 1,
+    "sharp": 1
    }
   },
   "ZOMBIE_SOLDIER_CUTLASS": {
-   "count": 3,
+   "count": 11,
    "reforges": {
     "epic": 1,
-    "spicy": 2
+    "gentle": 2,
+    "heroic": 4,
+    "legendary": 2,
+    "sharp": 1,
+    "spicy": 1
    }
   }
  }
